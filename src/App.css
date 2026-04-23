@@ -1,0 +1,287 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 24px 16px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.phone-frame {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.topbar,
+.screen-card {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 14px;
+  padding: 18px 18px 14px;
+  border-radius: 24px;
+}
+
+.eyebrow,
+.hero-kicker,
+.step-pill {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.eyebrow,
+.hero-kicker {
+  color: var(--accent);
+}
+
+.status-pill,
+.step-pill {
+  border-radius: 999px;
+  padding: 7px 10px;
+  white-space: nowrap;
+}
+
+.status-pill {
+  background: var(--pill);
+  color: var(--text-h);
+  font-size: 12px;
+}
+
+.step-pill {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.step-pill.neutral {
+  background: var(--pill);
+  color: var(--muted-strong);
+}
+
+.screen-card {
+  border-radius: 28px;
+  padding: 20px;
+}
+
+.hero-card h2,
+.card-header h3 {
+  margin: 8px 0 6px;
+}
+
+.progress-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 14px;
+}
+
+.progress-dot {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--pill);
+}
+
+.progress-dot.active {
+  background: var(--accent);
+}
+
+.flow-card,
+.log-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.person-stack,
+.confirm-stack,
+.action-column,
+.feed-list.mobile {
+  display: flex;
+  flex-direction: column;
+}
+
+.person-stack,
+.action-column,
+.feed-list.mobile {
+  gap: 12px;
+}
+
+.person-card {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--panel), var(--panel-strong));
+  border-radius: 22px;
+  padding: 18px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.person-name,
+.info-panel strong,
+.feed-item strong {
+  display: block;
+  color: var(--text-h);
+}
+
+.person-name {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.person-note,
+.info-panel small,
+.feed-item p,
+.feed-item small,
+.hero-card p,
+.log-card .empty-state,
+.flow-card p {
+  color: var(--text);
+}
+
+.upload-dropzone {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+  border: 1.5px dashed var(--border);
+  border-radius: 24px;
+  background: linear-gradient(180deg, var(--panel-strong), var(--panel));
+  text-align: center;
+  cursor: pointer;
+  padding: 22px;
+  gap: 8px;
+}
+
+.upload-dropzone.compact {
+  min-height: 160px;
+}
+
+.upload-dropzone input {
+  display: none;
+}
+
+.meal-preview {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+}
+
+.meal-preview.large {
+  aspect-ratio: 1 / 1;
+}
+
+.info-panel {
+  border: 1px solid var(--border);
+  background: var(--panel-strong);
+  border-radius: 20px;
+  padding: 14px;
+}
+
+.primary-button,
+.secondary-button,
+.ghost-button {
+  border-radius: 18px;
+  padding: 15px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary-button,
+.secondary-button {
+  border: 1px solid transparent;
+}
+
+.primary-button {
+  background: var(--accent);
+  color: white;
+}
+
+.secondary-button {
+  background: var(--panel-strong);
+  border-color: var(--border);
+  color: var(--text-h);
+}
+
+.ghost-button {
+  border: none;
+  background: transparent;
+  color: var(--muted-strong);
+  padding: 4px 0 0;
+}
+
+.wide {
+  width: 100%;
+}
+
+.success-card {
+  text-align: center;
+  align-items: center;
+}
+
+.success-badge {
+  width: fit-content;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.12);
+  color: #047857;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.feed-item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.feed-item.polished {
+  border: 1px solid var(--border);
+  background: var(--panel-strong);
+  border-radius: 22px;
+  padding: 10px;
+}
+
+.feed-item img {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.empty-state {
+  border: 1px dashed var(--border);
+  border-radius: 20px;
+  padding: 18px;
+  background: var(--panel-strong);
+}
+
+@media (max-width: 420px) {
+  .topbar,
+  .screen-card {
+    border-radius: 22px;
+  }
+
+  .screen-card {
+    padding: 16px;
+  }
+
+  .person-name {
+    font-size: 18px;
+  }
+}
